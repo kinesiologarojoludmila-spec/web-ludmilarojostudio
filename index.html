@@ -108,49 +108,49 @@
 
     <!-- ==================== NAVBAR GLOBAL ==================== -->
     <header class="sticky top-0 z-40 bg-superficie/95 backdrop-blur-md border-b border-carbon/15 shadow-xs">
-        <div class="max-w-6xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-1.5 sm:gap-3">
             <!-- Marca -->
-            <a href="#" onclick="navigateTo('landing'); closeMobileMenu(); return false;" class="group flex items-center gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-arena border border-carbon/20 flex items-center justify-center text-terracota group-hover:bg-terracota group-hover:text-superficie transition-colors">
-                    <span class="font-editorial text-2xl font-bold tracking-tighter">LR</span>
+            <a href="#" onclick="navigateTo('landing'); closeMobileMenu(); return false;" class="group flex items-center gap-2 sm:gap-3 min-w-0 shrink">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-arena border border-carbon/20 flex items-center justify-center text-terracota group-hover:bg-terracota group-hover:text-superficie transition-colors shrink-0">
+                    <span class="font-editorial text-lg sm:text-2xl font-bold tracking-tighter">LR</span>
                 </div>
-                <div class="flex flex-col">
-                    <div class="flex items-baseline gap-1.5">
-                        <span class="font-editorial text-2xl sm:text-[1.8rem] font-bold tracking-tight text-carbon leading-none">Ludmila</span>
-                        <span class="font-editorial text-2xl sm:text-[1.8rem] font-semibold italic text-terracota leading-none">Rojo</span>
+                <div class="flex flex-col min-w-0">
+                    <div class="flex items-baseline gap-1 sm:gap-1.5 whitespace-nowrap">
+                        <span class="font-editorial text-lg sm:text-2xl lg:text-[1.8rem] font-bold tracking-tight text-carbon leading-none">Ludmila</span>
+                        <span class="font-editorial text-lg sm:text-2xl lg:text-[1.8rem] font-semibold italic text-terracota leading-none">Rojo</span>
                     </div>
-                    <span class="text-[10px] uppercase tracking-[0.22em] text-oliva font-bold mt-1">
-                        Studio · Kinesiología & Postura
+                    <span class="text-[7px] sm:text-[9px] lg:text-[10px] uppercase tracking-[0.09em] sm:tracking-[0.18em] lg:tracking-[0.22em] text-oliva font-bold mt-0.5 sm:mt-1 whitespace-nowrap truncate">
+                        Studio ·
                     </span>
                 </div>
             </a>
 
             <!-- Navegación Desktop -->
-            <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.14em] font-semibold text-carbon">
-                <a href="#servicios" onclick="navigateTo('landing', 'servicios')" class="hover:text-terracota transition-colors py-1">Especialidades</a>
-                <a href="#recursos" onclick="navigateTo('landing', 'recursos')" class="hover:text-terracota transition-colors py-1">Recursos & Guías</a>
-                <a href="#sobre-mi" onclick="navigateTo('landing', 'sobre-mi')" class="hover:text-terracota transition-colors py-1">Sobre Mí</a>
-                <div class="h-5 w-px bg-carbon/20"></div>
-                <button onclick="navigateTo('booking')" class="bg-terracota hover:bg-terracota-dark text-superficie px-6 py-3 rounded-full transition-all duration-200 shadow-editorial flex items-center gap-2 text-xs uppercase tracking-[0.14em] font-bold">
-                    <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            <nav class="hidden md:flex items-center gap-3 lg:gap-6 text-[10px] lg:text-xs uppercase tracking-[0.08em] lg:tracking-[0.14em] font-semibold text-carbon whitespace-nowrap shrink-0">
+                <a href="#servicios" onclick="navigateTo('landing', 'servicios')" class="hover:text-terracota transition-colors py-1 whitespace-nowrap">Especialidades</a>
+                <a href="#recursos" onclick="navigateTo('landing', 'recursos')" class="hover:text-terracota transition-colors py-1 whitespace-nowrap">Recursos & Guías</a>
+                <a href="#sobre-mi" onclick="navigateTo('landing', 'sobre-mi')" class="hover:text-terracota transition-colors py-1 whitespace-nowrap">Sobre Mí</a>
+                <div class="h-5 w-px bg-carbon/20 shrink-0"></div>
+                <button onclick="navigateTo('booking')" class="bg-terracota hover:bg-terracota-dark text-superficie px-4 lg:px-6 py-2.5 lg:py-3 rounded-full transition-all duration-200 shadow-editorial flex items-center gap-1.5 lg:gap-2 text-[10px] lg:text-xs uppercase tracking-[0.08em] lg:tracking-[0.14em] font-bold whitespace-nowrap shrink-0">
+                    <i data-lucide="calendar-plus" class="w-3.5 h-3.5 lg:w-4 lg:h-4 shrink-0"></i>
                     <span>Consulta | Turnos</span>
                 </button>
-                <button onclick="openAdminGate()" title="Configuración del Consultorio" class="text-carbon hover:text-terracota bg-arena hover:bg-nude px-3.5 py-2.5 rounded-full border border-carbon/20 transition-all flex items-center gap-1.5 text-xs normal-case tracking-normal font-semibold">
-                    <i data-lucide="settings" class="w-4 h-4 text-oliva"></i>
+                <button onclick="openAdminGate()" title="Configuración del Consultorio" class="text-carbon hover:text-terracota bg-arena hover:bg-nude px-3 lg:px-3.5 py-2 lg:py-2.5 rounded-full border border-carbon/20 transition-all flex items-center gap-1.5 text-[11px] lg:text-xs normal-case tracking-normal font-semibold whitespace-nowrap shrink-0">
+                    <i data-lucide="settings" class="w-3.5 h-3.5 lg:w-4 lg:h-4 text-oliva shrink-0"></i>
                     <span>Configuración</span>
                 </button>
             </nav>
 
             <!-- Botones Móvil -->
-            <div class="flex md:hidden items-center gap-2">
-                <button onclick="navigateTo('booking')" class="bg-terracota text-superficie px-4 py-2.5 rounded-full text-[11px] uppercase tracking-[0.12em] font-bold shadow-editorial flex items-center gap-1.5">
+            <div class="flex md:hidden items-center gap-1.5 sm:gap-2 shrink-0">
+                <button onclick="navigateTo('booking')" class="bg-terracota text-superficie px-3 sm:px-4 py-2 sm:py-2.5 rounded-full text-[10px] sm:text-[11px] uppercase tracking-[0.1em] font-bold shadow-editorial flex items-center gap-1 whitespace-nowrap">
                     <span>Turnos</span>
-                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                    <i data-lucide="calendar" class="w-3.5 h-3.5 shrink-0"></i>
                 </button>
-                <button onclick="openAdminGate()" class="p-2.5 text-carbon bg-arena border border-carbon/20 rounded-full" aria-label="Configuración">
+                <button onclick="openAdminGate()" class="p-2 sm:p-2.5 text-carbon bg-arena border border-carbon/20 rounded-full shrink-0" aria-label="Configuración">
                     <i data-lucide="settings" class="w-4 h-4"></i>
                 </button>
-                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menú" class="p-2.5 rounded-xl bg-superficie border border-carbon/20 text-carbon">
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menú" class="p-2 sm:p-2.5 rounded-xl bg-superficie border border-carbon/20 text-carbon shrink-0">
                     <i id="mobile-menu-icon-open" data-lucide="menu" class="w-5 h-5"></i>
                     <i id="mobile-menu-icon-close" data-lucide="x" class="w-5 h-5 hidden"></i>
                 </button>
@@ -649,38 +649,96 @@
                     </div>
 
                     <!-- Agenda Activa (se abre al seleccionar el servicio) -->
-                    <div id="step-3-agenda-wrapper" class="hidden bg-superficie rounded-[1.75rem] border border-carbon/20 p-6 sm:p-8 shadow-editorial space-y-6">
-                        <div class="flex items-center justify-between border-b border-carbon/15 pb-3.5">
+                    <div id="step-3-agenda-wrapper" class="hidden bg-superficie rounded-[1.75rem] border border-carbon/20 p-6 sm:p-8 shadow-editorial space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-carbon/15 pb-3.5">
                             <div class="flex items-center gap-3">
                                 <span class="w-8 h-8 rounded-full bg-terracota text-superficie font-bold text-sm flex items-center justify-center">3</span>
                                 <h2 class="font-editorial text-2xl font-bold text-carbon">Elegí Día y Horario</h2>
                             </div>
-                        </div>
-
-                        <!-- Selector de Fecha -->
-                        <div>
-                            <label for="booking-date" class="block text-xs uppercase tracking-wider text-carbon font-bold mb-2">
-                                Seleccioná la fecha de tu turno
-                            </label>
-                            <div class="flex flex-col sm:flex-row sm:items-center gap-3">
-                                <input type="date" id="booking-date" class="w-full sm:w-auto px-4 py-3 rounded-xl bg-crema border border-carbon/25 text-carbon text-sm font-bold focus:outline-none focus:border-terracota">
-                                <span id="booking-day-label" class="text-sm text-oliva font-bold capitalize"></span>
+                            <!-- Selector de Vista: Por Mes / Por Día -->
+                            <div class="inline-flex rounded-full bg-arena p-1 border border-carbon/20" role="group" aria-label="Vista de calendario">
+                                <button type="button" id="pub-view-btn-month" onclick="setPublicCalendarView('month')" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span>Por Mes</span>
+                                </button>
+                                <button type="button" id="pub-view-btn-day" onclick="setPublicCalendarView('day')" class="px-3.5 py-1.5 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5">
+                                    <i data-lucide="calendar-days" class="w-3.5 h-3.5"></i>
+                                    <span>Por Día</span>
+                                </button>
                             </div>
-                            <p id="booking-schedule-info" class="text-xs text-grafito mt-2 flex items-center gap-1.5 font-medium"></p>
                         </div>
 
-                        <!-- Leyenda de colores de alto contraste -->
-                        <div class="flex flex-wrap items-center gap-3.5 py-2.5 px-3.5 rounded-xl bg-arena border border-carbon/15 text-xs font-semibold">
+                        <!-- VISTA MENSUAL PÚBLICA -->
+                        <div id="public-month-calendar-container" class="space-y-3">
+                            <div class="flex items-center justify-between bg-arena px-3.5 py-2.5 rounded-2xl border border-carbon/15">
+                                <button type="button" onclick="changePublicMonth(-1)" aria-label="Mes anterior" class="p-2 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                                </button>
+                                <span id="public-month-title" class="font-editorial text-xl font-bold text-carbon capitalize"></span>
+                                <button type="button" onclick="changePublicMonth(1)" aria-label="Mes siguiente" class="p-2 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+
+                            <!-- Encabezado días de la semana -->
+                            <div class="grid grid-cols-7 gap-1 text-center text-[10px] uppercase tracking-wider font-bold text-grafito pt-1">
+                                <span>Lun</span>
+                                <span>Mar</span>
+                                <span>Mié</span>
+                                <span>Jue</span>
+                                <span>Vie</span>
+                                <span>Sáb</span>
+                                <span>Dom</span>
+                            </div>
+
+                            <!-- Grilla de días del mes -->
+                            <div id="public-month-grid" class="grid grid-cols-7 gap-1.5"></div>
+
+                            <!-- Leyenda rápida del calendario mensual -->
+                            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-grafito pt-1 px-1">
+                                <span class="inline-flex items-center gap-1.5 font-semibold"><span class="w-2.5 h-2.5 rounded-full bg-oliva"></span> Día habitual</span>
+                                <span class="inline-flex items-center gap-1.5 font-semibold"><span class="w-2.5 h-2.5 rounded-full bg-terracota"></span> Turno especial</span>
+                                <span class="inline-flex items-center gap-1.5 font-semibold"><span class="w-2.5 h-2.5 rounded-full bg-carbon/30"></span> Completo / No disp.</span>
+                            </div>
+                        </div>
+
+                        <!-- VISTA DIARIA PÚBLICA (Navegador rápido por día) -->
+                        <div id="public-day-navigator" class="hidden space-y-2.5">
+                            <label for="booking-date" class="block text-xs uppercase tracking-wider text-carbon font-bold">
+                                Navegación diaria de turnos
+                            </label>
+                            <div class="flex items-center gap-2">
+                                <button type="button" onclick="shiftPublicDay(-1)" aria-label="Día anterior" class="p-3 rounded-xl bg-arena border border-carbon/20 text-carbon hover:bg-nude transition-colors shrink-0">
+                                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                                </button>
+                                <input type="date" id="booking-date" class="flex-1 px-3.5 py-2.5 rounded-xl bg-crema border border-carbon/25 text-carbon text-sm font-bold focus:outline-none focus:border-terracota">
+                                <button type="button" onclick="shiftPublicDay(1)" aria-label="Día siguiente" class="p-3 rounded-xl bg-arena border border-carbon/20 text-carbon hover:bg-nude transition-colors shrink-0">
+                                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Fecha seleccionada activa + Info de jornada -->
+                        <div class="p-3.5 rounded-2xl bg-crema border border-carbon/15 space-y-1">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-[11px] uppercase tracking-wider font-bold text-grafito">Fecha elegida:</span>
+                                <span id="booking-day-label" class="text-sm text-oliva-dark font-bold capitalize"></span>
+                            </div>
+                            <p id="booking-schedule-info" class="text-xs text-grafito flex items-center gap-1.5 font-medium"></p>
+                        </div>
+
+                        <!-- Leyenda de colores de turnos -->
+                        <div class="flex flex-wrap items-center gap-3 py-2 px-3 rounded-xl bg-arena border border-carbon/15 text-[11px] font-semibold">
                             <div class="flex items-center gap-1.5">
-                                <span class="w-3 h-3 rounded-full bg-oliva"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-oliva"></span>
                                 <span class="text-carbon">Habitual</span>
                             </div>
                             <div class="flex items-center gap-1.5">
-                                <span class="w-3 h-3 rounded-full bg-terracota"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-terracota"></span>
                                 <span class="text-terracota-dark">Especial (+recargo)</span>
                             </div>
                             <div class="flex items-center gap-1.5">
-                                <span class="w-3 h-3 rounded-full bg-nude border border-carbon/40"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-nude border border-carbon/40"></span>
                                 <span class="text-grafito line-through">Ocupado / Bloqueado</span>
                             </div>
                         </div>
@@ -688,11 +746,11 @@
                         <div>
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                                 <span class="text-xs uppercase tracking-wider text-carbon font-bold">
-                                    Hacé clic en un horario para ver detalles y reservar:
+                                    Horarios del día:
                                 </span>
                                 <label class="inline-flex items-center gap-2 cursor-pointer text-xs text-terracota-dark font-bold">
                                     <input type="checkbox" id="toggle-special-hours" class="rounded accent-terracota w-4 h-4" checked>
-                                    <span>Ver horarios especiales</span>
+                                    <span>Ver especiales</span>
                                 </label>
                             </div>
 
@@ -747,10 +805,10 @@
             <div id="admin-tab-agenda" class="admin-tab-content grid grid-cols-1 lg:grid-cols-12 gap-8">
                 
                 <!-- Bloqueador de turnos por rango horario -->
-                <div class="lg:col-span-5 bg-superficie p-6 sm:p-7 rounded-[1.75rem] border border-carbon/20 shadow-editorial space-y-4 h-fit">
+                <div class="lg:col-span-4 bg-superficie p-6 sm:p-7 rounded-[1.75rem] border border-carbon/20 shadow-editorial space-y-4 h-fit">
                     <h3 class="font-editorial text-2xl font-bold text-carbon flex items-center gap-2">
                         <i data-lucide="ban" class="w-5 h-5 text-terracota"></i>
-                        <span>Bloquear Turnos por Rango Horario</span>
+                        <span>Bloquear Franja Horaria</span>
                     </h3>
                     <p class="text-xs text-grafito leading-relaxed font-medium">
                         Elegí una fecha y bloqueá <strong>desde tal hora hasta tal hora</strong> (o la jornada completa) para que no puedan reservarse turnos en esa franja.
@@ -787,20 +845,83 @@
                     </form>
                 </div>
 
-                <!-- Listado de Turnos Reservados y Bloqueos Activos -->
-                <div class="lg:col-span-7 bg-superficie p-6 sm:p-7 rounded-[1.75rem] border border-carbon/20 shadow-editorial space-y-5">
+                <!-- Visor de Agenda Profesional con Selector Por Mes / Por Día -->
+                <div class="lg:col-span-8 bg-superficie p-6 sm:p-7 rounded-[1.75rem] border border-carbon/20 shadow-editorial space-y-5">
                     <div class="flex flex-wrap items-center justify-between gap-3 border-b border-carbon/15 pb-4">
                         <div>
-                            <h3 class="font-editorial text-2xl font-bold text-carbon">Turnos Reservados y Bloqueos</h3>
-                            <p class="text-xs text-grafito font-medium">Visualizá pacientes, zonas de dolor marcadas y liberá horarios cuando necesites.</p>
+                            <h3 class="font-editorial text-2xl font-bold text-carbon">Calendario del Consultorio</h3>
+                            <p class="text-xs text-grafito font-medium">Alterná entre la vista mensual general y la grilla horaria detallada por día.</p>
                         </div>
-                        <div class="flex items-center gap-2">
-                            <input type="date" id="admin-filter-date" class="px-3 py-2 rounded-xl bg-crema border border-carbon/25 text-xs font-bold">
-                            <button onclick="document.getElementById('admin-filter-date').value=''; renderAdminBookings();" class="text-xs text-terracota-dark font-bold hover:underline">Ver todos</button>
+                        <!-- Selector de Vista Admin: Por Mes / Por Día -->
+                        <div class="inline-flex rounded-full bg-arena p-1 border border-carbon/20" role="group" aria-label="Vista de agenda profesional">
+                            <button type="button" id="adm-view-btn-month" onclick="setAdminCalendarView('month')" class="px-4 py-2 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                <span>Por Mes</span>
+                            </button>
+                            <button type="button" id="adm-view-btn-day" onclick="setAdminCalendarView('day')" class="px-4 py-2 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5">
+                                <i data-lucide="calendar-days" class="w-3.5 h-3.5"></i>
+                                <span>Por Día</span>
+                            </button>
                         </div>
                     </div>
 
-                    <div id="admin-bookings-list" class="space-y-3.5"></div>
+                    <!-- VISTA MENSUAL ADMIN -->
+                    <div id="admin-month-view-container" class="space-y-4">
+                        <div class="flex items-center justify-between bg-arena px-4 py-3 rounded-2xl border border-carbon/15">
+                            <button type="button" onclick="changeAdminMonth(-1)" aria-label="Mes anterior" class="p-2 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                            </button>
+                            <div class="text-center">
+                                <span id="admin-month-title" class="font-editorial text-2xl font-bold text-carbon capitalize block leading-none"></span>
+                                <span class="text-[11px] text-grafito font-medium">Hacé clic en cualquier día para ver y gestionar sus horarios</span>
+                            </div>
+                            <button type="button" onclick="changeAdminMonth(1)" aria-label="Mes siguiente" class="p-2 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-7 gap-1.5 text-center text-[11px] uppercase tracking-wider font-bold text-grafito">
+                            <span>Lun</span>
+                            <span>Mar</span>
+                            <span>Mié</span>
+                            <span>Jue</span>
+                            <span>Vie</span>
+                            <span>Sáb</span>
+                            <span>Dom</span>
+                        </div>
+
+                        <div id="admin-month-grid" class="grid grid-cols-7 gap-1.5"></div>
+                    </div>
+
+                    <!-- VISTA DIARIA ADMIN -->
+                    <div id="admin-day-view-container" class="hidden space-y-5">
+                        <!-- Barra de navegación diaria -->
+                        <div class="flex flex-wrap items-center justify-between gap-3 bg-arena p-3.5 rounded-2xl border border-carbon/15">
+                            <div class="flex items-center gap-2">
+                                <button type="button" onclick="shiftAdminDay(-1)" aria-label="Día anterior" class="p-2.5 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                                </button>
+                                <input type="date" id="admin-selected-date" class="px-3.5 py-2 rounded-xl bg-superficie border border-carbon/25 text-xs sm:text-sm font-bold text-carbon">
+                                <button type="button" onclick="shiftAdminDay(1)" aria-label="Día siguiente" class="p-2.5 rounded-xl bg-superficie border border-carbon/20 text-carbon hover:bg-nude transition-colors">
+                                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                            <span id="admin-selected-day-label" class="text-xs sm:text-sm font-bold text-oliva-dark capitalize"></span>
+                        </div>
+
+                        <!-- Bloqueos por rango activos en el día -->
+                        <div id="admin-day-blocks-box" class="space-y-2"></div>
+
+                        <!-- Grilla horaria detallada del día (08:00 a 20:00) -->
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <h4 class="text-xs uppercase tracking-wider font-bold text-carbon">Grilla Horaria del Día (08:00 a 20:00 hs)</h4>
+                                <span class="text-[11px] text-grafito font-medium">Clic para bloquear o desbloquear cada horario</span>
+                            </div>
+                            <div id="admin-day-timeline" class="space-y-2.5"></div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
 
@@ -1004,7 +1125,7 @@
         <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="text-center md:text-left">
                 <p class="font-editorial text-2xl font-bold text-carbon">Ludmila <span class="italic font-semibold text-terracota">Rojo</span></p>
-                <p id="footer-address-text" class="text-xs uppercase tracking-[0.18em] text-oliva mt-1 font-bold">Studio · Kinesiología & Postura · Olavarría </p>
+                <p id="footer-address-text" class="text-xs uppercase tracking-[0.18em] text-oliva mt-1 font-bold">Studio · Kinesiología & Postura · Olavarría</p>
             </div>
             
             <div class="flex flex-wrap items-center justify-center gap-6 text-xs uppercase tracking-[0.14em] font-bold">
@@ -1054,7 +1175,7 @@
             </div>
 
             <div class="p-3 rounded-xl bg-arena border border-carbon/15 text-xs text-carbon">
-                <span class="font-bold text-oliva">Credenciales iniciales:</span> Usuario <code class="font-bold bg-superficie px-1.5 py-0.5 rounded">---</code> · Contraseña <code class="font-bold bg-superficie px-1.5 py-0.5 rounded">---</code>
+                <span class="font-bold text-oliva">Credenciales iniciales:</span> Usuario <code class="font-bold bg-superficie px-1.5 py-0.5 rounded">ludmila</code> · Contraseña <code class="font-bold bg-superficie px-1.5 py-0.5 rounded">studio2026</code>
             </div>
 
             <form id="admin-login-form" class="space-y-4">
@@ -1311,7 +1432,7 @@
             surchargeType: 'fixed',
             surchargeValue: 5000,
             whatsappNumber: '5492284323833',
-            studioAddress: 'Olavarría, Buenos Aires',
+            studioAddress: 'Av. Colón 2450, Olavarría, Buenos Aires',
             adminUser: 'ludmila',
             adminPass: 'studio2026'
         };
@@ -1326,6 +1447,13 @@
         let selectedPainZones = [];
         let pendingSlotSelection = null;
         let currentResourceFilter = 'Todos';
+
+        // Estado de las vistas de calendario (Mes / Día) en Agenda Pública y Admin
+        let publicCalendarView = 'month';
+        let publicCalendarCursor = new Date();
+        let adminCalendarView = 'month';
+        let adminCalendarCursor = new Date();
+        let adminSelectedDateStr = '';
 
         function saveServices() { localStorage.setItem(STORAGE_KEYS.SERVICES, JSON.stringify(services)); }
         function saveConfig() {
@@ -1580,6 +1708,9 @@
                 dateInput.value = formatDateISO(tomorrow);
             }
 
+            const [selY, selM] = dateInput.value.split('-').map(Number);
+            publicCalendarCursor = new Date(selY, selM - 1, 1);
+
             const srvSelect = document.getElementById('booking-service');
             const prevVal = srvSelect.value;
             srvSelect.innerHTML = `<option value="">-- Seleccioná el motivo de tu consulta --</option>`;
@@ -1597,6 +1728,158 @@
                 document.getElementById('step-2-clinical-wrapper').classList.add('hidden');
                 document.getElementById('step-3-agenda-wrapper').classList.add('hidden');
                 document.getElementById('agenda-locked-placeholder').classList.remove('hidden');
+            }
+        }
+
+        // --- SELECTOR DE VISTA POR MES / POR DÍA EN AGENDA PÚBLICA ---
+        function setPublicCalendarView(mode) {
+            publicCalendarView = mode;
+            const btnMonth = document.getElementById('pub-view-btn-month');
+            const btnDay = document.getElementById('pub-view-btn-day');
+            const monthContainer = document.getElementById('public-month-calendar-container');
+            const dayNavigator = document.getElementById('public-day-navigator');
+
+            if (mode === 'month') {
+                btnMonth.className = 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5';
+                btnDay.className = 'px-3.5 py-1.5 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5';
+                monthContainer.classList.remove('hidden');
+                dayNavigator.classList.add('hidden');
+                const currentVal = document.getElementById('booking-date').value;
+                if (currentVal) {
+                    const [y, m] = currentVal.split('-').map(Number);
+                    publicCalendarCursor = new Date(y, m - 1, 1);
+                }
+                renderPublicMonthCalendar();
+            } else {
+                btnDay.className = 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5';
+                btnMonth.className = 'px-3.5 py-1.5 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5';
+                monthContainer.classList.add('hidden');
+                dayNavigator.classList.remove('hidden');
+            }
+            lucide.createIcons();
+        }
+
+        function changePublicMonth(delta) {
+            publicCalendarCursor = new Date(publicCalendarCursor.getFullYear(), publicCalendarCursor.getMonth() + delta, 1);
+            renderPublicMonthCalendar();
+        }
+
+        function shiftPublicDay(delta) {
+            const dateInput = document.getElementById('booking-date');
+            const [y, m, d] = dateInput.value.split('-').map(Number);
+            const nextDate = new Date(y, m - 1, d + delta);
+            const nextStr = formatDateISO(nextDate);
+            const todayStr = formatDateISO(new Date());
+            const maxStr = getMaxBookingDateISO();
+
+            if (nextStr < todayStr) {
+                showToast('No podés seleccionar una fecha pasada.');
+                return;
+            }
+            if (nextStr > maxStr) {
+                showToast('Agenda habilitada hasta 2 meses hacia adelante.');
+                return;
+            }
+            dateInput.value = nextStr;
+            renderTimeSlots();
+        }
+
+        function getDayAvailabilitySummary(dateStr) {
+            const [y, m, d] = dateStr.split('-').map(Number);
+            const dateObj = new Date(y, m - 1, d);
+            const dayOfWeek = dateObj.getDay();
+            const isWorkingDay = config.workingDays.includes(dayOfWeek);
+            const habitStartMins = timeToMinutes(config.startTime);
+            const habitEndMins = timeToMinutes(config.endTime);
+            const step = Number(config.slotDuration) || 60;
+
+            let freeRegular = 0;
+            let freeSpecial = 0;
+
+            for (let mins = 8 * 60; mins < 21 * 60; mins += step) {
+                const status = isSlotBlockedOrOccupied(dateStr, mins, step);
+                if (!status.blocked) {
+                    const isReg = isWorkingDay && mins >= habitStartMins && mins < habitEndMins;
+                    if (isReg) freeRegular++;
+                    else freeSpecial++;
+                }
+            }
+            return { isWorkingDay, freeRegular, freeSpecial };
+        }
+
+        function renderPublicMonthCalendar() {
+            const grid = document.getElementById('public-month-grid');
+            const titleEl = document.getElementById('public-month-title');
+            if (!grid || !titleEl) return;
+
+            const year = publicCalendarCursor.getFullYear();
+            const month = publicCalendarCursor.getMonth();
+            titleEl.textContent = publicCalendarCursor.toLocaleDateString('es-AR', { month: 'long', year: 'numeric' });
+
+            const firstDay = new Date(year, month, 1);
+            // Convertir domingo=0 a índice lunes=0..domingo=6
+            const startOffset = (firstDay.getDay() + 6) % 7;
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+            const todayStr = formatDateISO(new Date());
+            const maxStr = getMaxBookingDateISO();
+            const selectedStr = document.getElementById('booking-date').value;
+
+            grid.innerHTML = '';
+
+            // Celdas vacías iniciales
+            for (let i = 0; i < startOffset; i++) {
+                const empty = document.createElement('div');
+                empty.className = 'h-12 sm:h-13 rounded-xl bg-crema/50';
+                grid.appendChild(empty);
+            }
+
+            for (let day = 1; day <= daysInMonth; day++) {
+                const cellDate = new Date(year, month, day);
+                const cellStr = formatDateISO(cellDate);
+                const isOutOfRange = cellStr < todayStr || cellStr > maxStr;
+                const isSelected = cellStr === selectedStr;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+
+                if (isOutOfRange) {
+                    btn.disabled = true;
+                    btn.className = 'h-12 sm:h-13 rounded-xl bg-arena/60 text-grafito/45 text-xs font-semibold flex flex-col items-center justify-center cursor-not-allowed';
+                    btn.innerHTML = `<span>${day}</span>`;
+                } else {
+                    const avail = getDayAvailabilitySummary(cellStr);
+                    const hasAnyFree = (avail.freeRegular + avail.freeSpecial) > 0;
+
+                    if (isSelected) {
+                        btn.className = 'h-12 sm:h-13 rounded-xl bg-terracota text-superficie text-xs font-bold flex flex-col items-center justify-center shadow-editorial ring-2 ring-carbon/20 transition-all';
+                    } else if (!hasAnyFree) {
+                        btn.className = 'h-12 sm:h-13 rounded-xl bg-nude/80 text-grafito text-xs font-semibold flex flex-col items-center justify-center hover:bg-nude transition-all';
+                    } else {
+                        btn.className = 'h-12 sm:h-13 rounded-xl bg-crema hover:bg-arena border border-carbon/20 text-carbon text-xs font-bold flex flex-col items-center justify-center transition-all';
+                    }
+
+                    const dotColor = isSelected
+                        ? 'bg-superficie'
+                        : avail.freeRegular > 0
+                            ? 'bg-oliva'
+                            : avail.freeSpecial > 0
+                                ? 'bg-terracota'
+                                : 'bg-carbon/30';
+
+                    btn.innerHTML = `
+                        <span>${day}</span>
+                        <span class="w-1.5 h-1.5 rounded-full ${dotColor} mt-1"></span>
+                    `;
+
+                    btn.onclick = () => {
+                        document.getElementById('booking-date').value = cellStr;
+                        renderPublicMonthCalendar();
+                        renderTimeSlots();
+                    };
+                }
+
+                grid.appendChild(btn);
             }
         }
 
@@ -1639,6 +1922,7 @@
             document.getElementById('agenda-locked-placeholder').classList.add('hidden');
             document.getElementById('step-3-agenda-wrapper').classList.remove('hidden');
 
+            setPublicCalendarView(publicCalendarView);
             renderTimeSlots();
             lucide.createIcons();
         }
@@ -1698,33 +1982,68 @@
             // 1. Bloqueos por rango horario guardados localmente
             for (const blk of rangeBlocks) {
                 if (blk.date !== dateStr) continue;
-                if (blk.fullDay) return { blocked: true, reason: blk.note || 'Día bloqueado' };
+                if (blk.fullDay) {
+                    return {
+                        blocked: true,
+                        reason: blk.note || 'Día bloqueado',
+                        blockSource: 'local',
+                        blockId: blk.id,
+                        fullDay: true,
+                        fromTime: blk.fromTime,
+                        toTime: blk.toTime
+                    };
+                }
                 const bFrom = timeToMinutes(blk.fromTime);
                 const bTo = timeToMinutes(blk.toTime);
                 if (slotMins < bTo && slotEndMins > bFrom) {
-                    return { blocked: true, reason: blk.note || 'Franja bloqueada' };
+                    return {
+                        blocked: true,
+                        reason: blk.note || 'Franja bloqueada',
+                        blockSource: 'local',
+                        blockId: blk.id,
+                        fullDay: false,
+                        fromTime: blk.fromTime,
+                        toTime: blk.toTime
+                    };
                 }
             }
 
             // 2. Bloqueos sincronizados en Firebase (soporta rangos "RANGO:HH:MM-HH:MM" y horarios puntuales)
             for (const h of window.horariosNube) {
                 if (h.fecha !== dateStr) continue;
-                if (h.hora === 'TODO_EL_DIA') return { blocked: true, reason: 'Día bloqueado' };
+                if (h.hora === 'TODO_EL_DIA') {
+                    return {
+                        blocked: true,
+                        reason: h.motivo || 'Día bloqueado',
+                        blockSource: 'cloud',
+                        cloudHora: 'TODO_EL_DIA'
+                    };
+                }
                 if (h.hora && h.hora.startsWith('RANGO:')) {
                     const [rFromStr, rToStr] = h.hora.replace('RANGO:', '').split('-');
                     const rFrom = timeToMinutes(rFromStr);
                     const rTo = timeToMinutes(rToStr);
                     if (slotMins < rTo && slotEndMins > rFrom) {
-                        return { blocked: true, reason: h.motivo || 'Franja bloqueada' };
+                        return {
+                            blocked: true,
+                            reason: h.motivo || 'Franja bloqueada',
+                            blockSource: 'cloud',
+                            cloudHora: h.hora
+                        };
                     }
                 } else if (h.hora === timeStr) {
-                    return { blocked: true, reason: 'Ocupado' };
+                    return {
+                        blocked: true,
+                        reason: h.motivo || 'Bloqueado en nube',
+                        blockSource: 'cloud',
+                        cloudHora: timeStr
+                    };
                 }
             }
 
             // 3. Turnos ya reservados en local
             const localBk = bookings.find(b => b.date === dateStr && b.time === timeStr);
-            if (localBk) return { blocked: true, reason: 'Ocupado' };
+            if (localBk) return { blocked: true, reason: 'Ocupado', blockSource: 'booking' };
 
             return { blocked: false, reason: '' };
         }
@@ -1825,6 +2144,9 @@
                 e.target.value = maxStr;
                 showToast('Agenda habilitada hasta 2 meses hacia adelante.');
             }
+            const [y, m] = e.target.value.split('-').map(Number);
+            publicCalendarCursor = new Date(y, m - 1, 1);
+            renderPublicMonthCalendar();
             renderTimeSlots();
         });
 
@@ -1981,17 +2303,17 @@
             pendingSlotSelection = null;
 
             renderTimeSlots();
+            renderPublicMonthCalendar();
             document.getElementById('modal-booking-success').classList.remove('hidden');
             lucide.createIcons();
         }
 
-        // --- LOGIN Y ÁREA DE CONFIGURACIÓN (USUARIO Y CONTRASEÑA) ---
+        // --- ACCESO Y NAVEGACIÓN DEL PANEL DE CONFIGURACIÓN ---
         function openAdminGate() {
-            document.getElementById('login-username').value = '';
-            document.getElementById('login-password').value = '';
             document.getElementById('login-error').classList.add('hidden');
+            document.getElementById('admin-login-form').reset();
             document.getElementById('modal-login').classList.remove('hidden');
-            setTimeout(() => document.getElementById('login-username').focus(), 80);
+            setTimeout(() => document.getElementById('login-username')?.focus(), 50);
         }
 
         document.getElementById('admin-login-form').addEventListener('submit', (e) => {
@@ -1999,10 +2321,10 @@
             const user = document.getElementById('login-username').value.trim();
             const pass = document.getElementById('login-password').value;
 
-            if (user.toLowerCase() === (config.adminUser || 'ludmila').toLowerCase() && pass === (config.adminPass || 'studio2026')) {
+            if (user === (config.adminUser || 'ludmila') && pass === (config.adminPass || 'studio2026')) {
                 closeModal('modal-login');
                 navigateTo('admin');
-                showToast(`Bienvenida, ${config.adminUser}`);
+                showToast('Sesión iniciada en Área de Configuración');
             } else {
                 document.getElementById('login-error').classList.remove('hidden');
             }
@@ -2010,19 +2332,25 @@
 
         function logoutAdmin() {
             navigateTo('landing');
-            showToast('Sesión cerrada');
+            showToast('Sesión profesional cerrada');
         }
 
         function switchAdminTab(tabName) {
             document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
-            document.getElementById(`admin-tab-${tabName}`).classList.remove('hidden');
-
             document.querySelectorAll('.admin-tab-btn').forEach(btn => {
                 btn.className = 'admin-tab-btn px-5 py-3 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-superficie text-carbon border border-carbon/20 hover:bg-arena flex items-center gap-2';
             });
-            document.getElementById(`tab-btn-${tabName}`).className = 'admin-tab-btn px-5 py-3 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-carbon text-superficie shadow-editorial flex items-center gap-2';
 
-            if (tabName === 'agenda') renderAdminBookings();
+            const activeContent = document.getElementById(`admin-tab-${tabName}`);
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            if (activeContent) activeContent.classList.remove('hidden');
+            if (activeBtn) {
+                activeBtn.className = 'admin-tab-btn px-5 py-3 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-carbon text-superficie shadow-editorial flex items-center gap-2';
+            }
+
+            if (tabName === 'agenda') {
+                setAdminCalendarView(adminCalendarView);
+            }
             if (tabName === 'schedule') renderAdminScheduleConfig();
             if (tabName === 'services') renderAdminServices();
             if (tabName === 'resources') renderAdminResources();
@@ -2030,10 +2358,348 @@
         }
 
         function initAdminView() {
+            const todayIso = formatDateISO(new Date());
             const blockDate = document.getElementById('block-date');
-            if (!blockDate.value) blockDate.value = formatDateISO(new Date());
+            if (!blockDate.value) blockDate.value = todayIso;
+
+            if (!adminSelectedDateStr) adminSelectedDateStr = todayIso;
+            const admDateInput = document.getElementById('admin-selected-date');
+            if (admDateInput) admDateInput.value = adminSelectedDateStr;
+
+            const [y, m] = adminSelectedDateStr.split('-').map(Number);
+            adminCalendarCursor = new Date(y, m - 1, 1);
+
             switchAdminTab('agenda');
         }
+
+        // --- SELECTOR DE VISTA POR MES / POR DÍA EN PANEL DE ADMINISTRACIÓN ---
+        function setAdminCalendarView(mode) {
+            adminCalendarView = mode;
+            const btnMonth = document.getElementById('adm-view-btn-month');
+            const btnDay = document.getElementById('adm-view-btn-day');
+            const monthContainer = document.getElementById('admin-month-view-container');
+            const dayContainer = document.getElementById('admin-day-view-container');
+
+            if (mode === 'month') {
+                btnMonth.className = 'px-4 py-2 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5';
+                btnDay.className = 'px-4 py-2 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5';
+                monthContainer.classList.remove('hidden');
+                dayContainer.classList.add('hidden');
+                renderAdminMonthCalendar();
+            } else {
+                btnDay.className = 'px-4 py-2 rounded-full text-xs font-bold bg-carbon text-superficie transition-all flex items-center gap-1.5';
+                btnMonth.className = 'px-4 py-2 rounded-full text-xs font-bold text-carbon hover:text-terracota transition-all flex items-center gap-1.5';
+                monthContainer.classList.add('hidden');
+                dayContainer.classList.remove('hidden');
+                renderAdminDayView();
+            }
+            lucide.createIcons();
+        }
+
+        function changeAdminMonth(delta) {
+            adminCalendarCursor = new Date(adminCalendarCursor.getFullYear(), adminCalendarCursor.getMonth() + delta, 1);
+            renderAdminMonthCalendar();
+        }
+
+        function shiftAdminDay(delta) {
+            const [y, m, d] = adminSelectedDateStr.split('-').map(Number);
+            const nextDate = new Date(y, m - 1, d + delta);
+            adminSelectedDateStr = formatDateISO(nextDate);
+            document.getElementById('admin-selected-date').value = adminSelectedDateStr;
+            document.getElementById('block-date').value = adminSelectedDateStr;
+            adminCalendarCursor = new Date(nextDate.getFullYear(), nextDate.getMonth(), 1);
+            renderAdminDayView();
+        }
+
+        function openAdminDayFromMonth(dateStr) {
+            adminSelectedDateStr = dateStr;
+            document.getElementById('admin-selected-date').value = dateStr;
+            document.getElementById('block-date').value = dateStr;
+            setAdminCalendarView('day');
+        }
+
+        function renderAdminMonthCalendar() {
+            const grid = document.getElementById('admin-month-grid');
+            const titleEl = document.getElementById('admin-month-title');
+            if (!grid || !titleEl) return;
+
+            const year = adminCalendarCursor.getFullYear();
+            const month = adminCalendarCursor.getMonth();
+            titleEl.textContent = adminCalendarCursor.toLocaleDateString('es-AR', { month: 'long', year: 'numeric' });
+
+            const firstDay = new Date(year, month, 1);
+            const startOffset = (firstDay.getDay() + 6) % 7;
+            const daysInMonth = new Date(year, month + 1, 0).getDate();
+            const todayStr = formatDateISO(new Date());
+
+            grid.innerHTML = '';
+
+            for (let i = 0; i < startOffset; i++) {
+                const empty = document.createElement('div');
+                empty.className = 'min-h-[76px] sm:min-h-[88px] rounded-2xl bg-crema/40';
+                grid.appendChild(empty);
+            }
+
+            for (let day = 1; day <= daysInMonth; day++) {
+                const cellDate = new Date(year, month, day);
+                const cellStr = formatDateISO(cellDate);
+                const isToday = cellStr === todayStr;
+                const isSelected = cellStr === adminSelectedDateStr;
+
+                const dayBookings = bookings.filter(b => b.date === cellStr);
+                const dayBlocks = rangeBlocks.filter(b => b.date === cellStr);
+                const hasFullDayBlock = dayBlocks.some(b => b.fullDay);
+
+                const cellBtn = document.createElement('button');
+                cellBtn.type = 'button';
+                cellBtn.className = `min-h-[76px] sm:min-h-[88px] p-2 rounded-2xl border text-left flex flex-col justify-between transition-all hover:border-terracota ${
+                    isSelected
+                        ? 'bg-arena border-2 border-terracota shadow-xs'
+                        : 'bg-crema border-carbon/20 hover:bg-arena/70'
+                }`;
+
+                let badgesHtml = '';
+                if (hasFullDayBlock) {
+                    badgesHtml += `<span class="block w-full truncate px-1.5 py-0.5 rounded bg-carbon text-superficie text-[9px] font-bold">Día bloqueado</span>`;
+                } else {
+                    if (dayBookings.length > 0) {
+                        badgesHtml += `<span class="block w-full truncate px-1.5 py-0.5 rounded bg-oliva text-superficie text-[9px] font-bold">${dayBookings.length} ${dayBookings.length === 1 ? 'turno' : 'turnos'}</span>`;
+                    }
+                    if (dayBlocks.length > 0) {
+                        badgesHtml += `<span class="block w-full truncate px-1.5 py-0.5 rounded bg-terracota-soft text-terracota-dark text-[9px] font-bold">${dayBlocks.length} bloq.</span>`;
+                    }
+                }
+
+                cellBtn.innerHTML = `
+                    <div class="flex items-center justify-between w-full">
+                        <span class="text-xs font-bold ${isToday ? 'w-6 h-6 rounded-full bg-terracota text-superficie flex items-center justify-center' : 'text-carbon'}">${day}</span>
+                    </div>
+                    <div class="space-y-1 w-full mt-1">
+                        ${badgesHtml || `<span class="text-[9px] text-grafito/60 font-medium">Libre</span>`}
+                    </div>
+                `;
+
+                cellBtn.onclick = () => openAdminDayFromMonth(cellStr);
+                grid.appendChild(cellBtn);
+            }
+        }
+
+        function renderAdminBookings() {
+            if (adminCalendarView === 'month') {
+                renderAdminMonthCalendar();
+            } else {
+                renderAdminDayView();
+            }
+        }
+
+        function renderAdminDayView() {
+            const timeline = document.getElementById('admin-day-timeline');
+            const blocksBox = document.getElementById('admin-day-blocks-box');
+            const dayLabel = document.getElementById('admin-selected-day-label');
+            if (!timeline || !blocksBox) return;
+
+            if (!adminSelectedDateStr) adminSelectedDateStr = formatDateISO(new Date());
+            document.getElementById('admin-selected-date').value = adminSelectedDateStr;
+            dayLabel.textContent = formatDateReadable(adminSelectedDateStr);
+
+            // 1. Mostrar bloqueos por rango activos para este día
+            const dayBlocks = rangeBlocks.filter(b => b.date === adminSelectedDateStr);
+            blocksBox.innerHTML = '';
+            dayBlocks.forEach(blk => {
+                const rangeLabel = blk.fullDay ? 'Todo el día bloqueado' : `De ${blk.fromTime} a ${blk.toTime} hs`;
+                const div = document.createElement('div');
+                div.className = 'p-3.5 rounded-2xl bg-arena border-2 border-carbon/20 flex flex-wrap items-center justify-between gap-2';
+                div.innerHTML = `
+                    <div class="flex items-center gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded-lg bg-carbon text-superficie font-bold">${rangeLabel}</span>
+                        <span class="font-bold text-grafito">Motivo: ${blk.note}</span>
+                    </div>
+                    <button type="button" onclick="removeRangeBlock('${blk.id}', '${blk.date}', ${blk.fullDay}, '${blk.fromTime}', '${blk.toTime}')" class="px-3 py-1.5 rounded-xl bg-superficie border border-terracota text-terracota-dark hover:bg-terracota hover:text-superficie text-xs font-bold transition-colors flex items-center gap-1">
+                        <i data-lucide="unlock" class="w-3.5 h-3.5"></i>
+                        <span>Desbloquear franja</span>
+                    </button>
+                `;
+                blocksBox.appendChild(div);
+            });
+
+            // 2. Renderizar grilla horaria de 08:00 a 20:00 hs
+            const step = Number(config.slotDuration) || 60;
+            const dayBookings = bookings.filter(b => b.date === adminSelectedDateStr);
+            timeline.innerHTML = '';
+
+            for (let mins = 8 * 60; mins <= 20 * 60; mins += step) {
+                const timeStr = minutesToTime(mins);
+                const endStr = minutesToTime(mins + step);
+                const bk = dayBookings.find(b => b.time === timeStr);
+                const blockStatus = isSlotBlockedOrOccupied(adminSelectedDateStr, mins, step);
+
+                const row = document.createElement('div');
+
+                if (bk) {
+                    const zonesStr = bk.painZones && bk.painZones.length > 0 ? bk.painZones.join(', ') : 'No marcadas';
+                    const contraStr = bk.contraindications && bk.contraindications.length > 0 ? bk.contraindications.join(', ') : 'Ninguna';
+
+                    row.className = `p-4 rounded-2xl border-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                        bk.isSpecialHour ? 'bg-terracota-soft border-terracota/50' : 'bg-oliva-soft border-oliva/40'
+                    }`;
+                    row.innerHTML = `
+                        <div class="space-y-1">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-lg bg-oliva text-superficie text-xs font-bold">${timeStr} hs</span>
+                                <span class="text-sm font-bold text-carbon">${bk.patientName}</span>
+                                ${bk.patientPhone ? `<span class="text-xs font-semibold text-grafito">(${bk.patientPhone})</span>` : ''}
+                                ${bk.isSpecialHour ? `<span class="px-2 py-0.5 rounded-full bg-terracota text-superficie text-[10px] font-bold">Especial</span>` : ''}
+                            </div>
+                            <p class="text-xs font-bold text-terracota-dark">${bk.serviceName} ${bk.price > 0 ? `· ${formatCurrency(bk.price)}` : ''}</p>
+                            <p class="text-xs text-carbon"><strong>Zonas de dolor:</strong> ${zonesStr}</p>
+                            <p class="text-xs text-grafito"><strong>Contraindicaciones:</strong> ${contraStr}</p>
+                        </div>
+                        <button type="button" onclick="deleteBooking('${bk.id}', '${bk.date}', '${bk.time}')" class="px-3.5 py-2 rounded-xl bg-superficie border border-terracota text-terracota-dark hover:bg-terracota hover:text-superficie text-xs font-bold transition-colors flex items-center gap-1.5 shrink-0">
+                            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                            <span>Cancelar Turno</span>
+                        </button>
+                    `;
+                } else if (blockStatus.blocked) {
+                    row.className = 'p-3.5 rounded-2xl slot-tachado border border-carbon/20 flex flex-wrap items-center justify-between gap-3';
+                    row.innerHTML = `
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-carbon/80 text-superficie text-xs font-bold">${timeStr} hs</span>
+                            <span class="text-xs font-bold text-grafito">Bloqueado · ${blockStatus.reason}</span>
+                        </div>
+                        <button type="button" onclick="unblockSlotFromAdmin('${adminSelectedDateStr}', ${mins}, ${step})" class="px-3.5 py-1.5 rounded-xl bg-superficie border border-oliva text-oliva-dark hover:bg-oliva hover:text-superficie text-xs font-bold transition-colors flex items-center gap-1.5">
+                            <i data-lucide="unlock" class="w-3.5 h-3.5"></i>
+                            <span>Desbloquear</span>
+                        </button>
+                    `;
+                } else {
+                    row.className = 'p-3.5 rounded-2xl bg-crema border border-carbon/15 hover:border-carbon/30 flex items-center justify-between gap-3 transition-colors';
+                    row.innerHTML = `
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-superficie border border-carbon/20 text-carbon text-xs font-bold">${timeStr} hs</span>
+                            <span class="text-xs font-semibold text-oliva-dark">Horario disponible</span>
+                        </div>
+                        <button type="button" onclick="quickBlockSingleSlot('${adminSelectedDateStr}', '${timeStr}', '${endStr}')" class="px-3 py-1.5 rounded-xl bg-superficie border border-carbon/25 hover:border-terracota hover:text-terracota-dark text-xs font-bold text-carbon transition-colors flex items-center gap-1.5">
+                            <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+                            <span>Bloquear hora</span>
+                        </button>
+                    `;
+                }
+
+                timeline.appendChild(row);
+            }
+            lucide.createIcons();
+        }
+
+        async function unblockSlotFromAdmin(dateStr, slotMins, step) {
+            const slotEndMins = slotMins + step;
+            const timeStr = minutesToTime(slotMins);
+
+            // 1. Si el horario forma parte de un bloqueo local (puntual o de rango), dividirlo o eliminarlo para liberar esa hora exacta
+            const updatedBlocks = [];
+            const cloudUpdates = [];
+
+            for (const blk of rangeBlocks) {
+                if (blk.date !== dateStr) {
+                    updatedBlocks.push(blk);
+                    continue;
+                }
+                const bFrom = blk.fullDay ? 8 * 60 : timeToMinutes(blk.fromTime);
+                const bTo = blk.fullDay ? 21 * 60 : timeToMinutes(blk.toTime);
+
+                if (slotMins < bTo && slotEndMins > bFrom) {
+                    // Eliminar registro anterior en nube
+                    const oldCloudHora = blk.fullDay ? 'TODO_EL_DIA' : `RANGO:${blk.fromTime}-${blk.toTime}`;
+                    cloudUpdates.push({ action: 'delete', hora: oldCloudHora });
+
+                    // Conservar tramo anterior si existe
+                    if (bFrom < slotMins) {
+                        const prevFrom = minutesToTime(bFrom);
+                        const prevTo = minutesToTime(slotMins);
+                        updatedBlocks.push({
+                            id: 'blk-' + Date.now() + '-a',
+                            date: dateStr,
+                            fullDay: false,
+                            fromTime: prevFrom,
+                            toTime: prevTo,
+                            note: blk.note
+                        });
+                        cloudUpdates.push({ action: 'add', hora: `RANGO:${prevFrom}-${prevTo}`, note: blk.note });
+                    }
+                    // Conservar tramo posterior si existe
+                    if (bTo > slotEndMins) {
+                        const nextFrom = minutesToTime(slotEndMins);
+                        const nextTo = minutesToTime(bTo);
+                        updatedBlocks.push({
+                            id: 'blk-' + Date.now() + '-b',
+                            date: dateStr,
+                            fullDay: false,
+                            fromTime: nextFrom,
+                            toTime: nextTo,
+                            note: blk.note
+                        });
+                        cloudUpdates.push({ action: 'add', hora: `RANGO:${nextFrom}-${nextTo}`, note: blk.note });
+                    }
+                } else {
+                    updatedBlocks.push(blk);
+                }
+            }
+
+            rangeBlocks = updatedBlocks;
+            saveBlocks();
+
+            if (typeof window.liberarHorarioNube === 'function') {
+                for (const op of cloudUpdates) {
+                    if (op.action === 'delete') await window.liberarHorarioNube(dateStr, op.hora);
+                    if (op.action === 'add' && typeof window.bloquearHorarioNube === 'function') {
+                        await window.bloquearHorarioNube(dateStr, op.hora, op.note);
+                    }
+                }
+                // También liberar si existía un bloqueo directo en la nube para esa hora o rango
+                await window.liberarHorarioNube(dateStr, timeStr);
+                await window.liberarHorarioNube(dateStr, 'TODO_EL_DIA');
+                for (const h of [...window.horariosNube]) {
+                    if (h.fecha === dateStr && h.hora && h.hora.startsWith('RANGO:')) {
+                        const [rFromStr, rToStr] = h.hora.replace('RANGO:', '').split('-');
+                        if (slotMins < timeToMinutes(rToStr) && slotEndMins > timeToMinutes(rFromStr)) {
+                            await window.liberarHorarioNube(dateStr, h.hora);
+                        }
+                    }
+                }
+            }
+
+            renderAdminDayView();
+            renderTimeSlots();
+            renderPublicMonthCalendar();
+            showToast(`Horario de ${timeStr} hs desbloqueado`);
+        }
+
+        async function quickBlockSingleSlot(dateStr, fromTime, toTime) {
+            const newBlock = {
+                id: 'blk-' + Date.now(),
+                date: dateStr,
+                fullDay: false,
+                fromTime,
+                toTime,
+                note: 'Bloqueo puntual'
+            };
+            rangeBlocks.push(newBlock);
+            saveBlocks();
+
+            if (typeof window.bloquearHorarioNube === 'function') {
+                await window.bloquearHorarioNube(dateStr, `RANGO:${fromTime}-${toTime}`, 'Bloqueo puntual');
+            }
+            renderAdminDayView();
+            showToast(`Horario de ${fromTime} hs bloqueado`);
+        }
+
+        document.getElementById('admin-selected-date').addEventListener('change', (e) => {
+            if (!e.target.value) return;
+            adminSelectedDateStr = e.target.value;
+            document.getElementById('block-date').value = adminSelectedDateStr;
+            const [y, m] = adminSelectedDateStr.split('-').map(Number);
+            adminCalendarCursor = new Date(y, m - 1, 1);
+            renderAdminDayView();
+        });
 
         // Bloqueo de turnos "de tal hora a tal hora" o día completo
         document.getElementById('block-full-day-chk').addEventListener('change', (e) => {
@@ -2072,85 +2738,12 @@
                 await window.bloquearHorarioNube(date, cloudHora, note);
             }
 
+            adminSelectedDateStr = date;
+            document.getElementById('admin-selected-date').value = date;
             document.getElementById('block-note').value = '';
             renderAdminBookings();
             showToast(fullDay ? 'Día completo bloqueado' : `Franja de ${fromTime} a ${toTime} hs bloqueada`);
         });
-
-        document.getElementById('admin-filter-date').addEventListener('change', renderAdminBookings);
-
-        function renderAdminBookings() {
-            const container = document.getElementById('admin-bookings-list');
-            const filterDate = document.getElementById('admin-filter-date').value;
-
-            let filteredBookings = [...bookings];
-            let filteredBlocks = [...rangeBlocks];
-
-            if (filterDate) {
-                filteredBookings = filteredBookings.filter(b => b.date === filterDate);
-                filteredBlocks = filteredBlocks.filter(b => b.date === filterDate);
-            }
-
-            if (filteredBookings.length === 0 && filteredBlocks.length === 0) {
-                container.innerHTML = `<p class="text-sm text-grafito py-8 text-center bg-arena rounded-2xl border border-carbon/15 font-medium">No hay turnos agendados ni bloqueos horarios para mostrar.</p>`;
-                return;
-            }
-
-            container.innerHTML = '';
-
-            // Renderizar bloqueos por rango horario
-            filteredBlocks.sort((a, b) => a.date.localeCompare(b.date)).forEach(blk => {
-                const readableDate = blk.date.split('-').reverse().join('/');
-                const rangeLabel = blk.fullDay ? 'Todo el día bloqueado' : `De ${blk.fromTime} a ${blk.toTime} hs`;
-                const card = document.createElement('div');
-                card.className = 'p-4 rounded-2xl bg-arena border-2 border-carbon/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
-                card.innerHTML = `
-                    <div class="space-y-1">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <span class="px-2.5 py-0.5 rounded-lg bg-carbon text-superficie text-xs font-bold">${readableDate} · ${rangeLabel}</span>
-                            <span class="px-2.5 py-0.5 rounded-full bg-terracota-soft text-terracota-dark text-xs font-bold">Bloqueo Agenda</span>
-                        </div>
-                        <p class="text-xs font-bold text-grafito">Motivo: ${blk.note}</p>
-                    </div>
-                    <button onclick="removeRangeBlock('${blk.id}', '${blk.date}', ${blk.fullDay}, '${blk.fromTime}', '${blk.toTime}')" class="px-3.5 py-2 rounded-xl bg-superficie border border-terracota text-terracota-dark hover:bg-terracota hover:text-superficie text-xs font-bold transition-colors flex items-center gap-1.5 shrink-0">
-                        <i data-lucide="unlock" class="w-3.5 h-3.5"></i>
-                        <span>Desbloquear</span>
-                    </button>
-                `;
-                container.appendChild(card);
-            });
-
-            // Renderizar turnos de pacientes
-            filteredBookings.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).forEach(bk => {
-                const readableDate = bk.date.split('-').reverse().join('/');
-                const zonesStr = bk.painZones && bk.painZones.length > 0 ? bk.painZones.join(', ') : 'No marcadas';
-                const contraStr = bk.contraindications && bk.contraindications.length > 0 ? bk.contraindications.join(', ') : 'Ninguna';
-
-                const card = document.createElement('div');
-                card.className = `p-4 rounded-2xl border-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 ${
-                    bk.isSpecialHour ? 'bg-terracota-soft border-terracota/40' : 'bg-crema border-carbon/20'
-                }`;
-                card.innerHTML = `
-                    <div class="space-y-1.5">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <span class="px-2.5 py-0.5 rounded-lg bg-oliva text-superficie text-xs font-bold">${readableDate} · ${bk.time} hs</span>
-                            <span class="text-sm font-bold text-carbon">${bk.patientName}</span>
-                            ${bk.patientPhone ? `<span class="text-xs font-semibold text-grafito">(${bk.patientPhone})</span>` : ''}
-                            ${bk.isSpecialHour ? `<span class="px-2 py-0.5 rounded-full bg-terracota text-superficie text-[10px] font-bold">Especial</span>` : ''}
-                        </div>
-                        <p class="text-xs font-bold text-terracota-dark">${bk.serviceName} ${bk.price > 0 ? `· ${formatCurrency(bk.price)}` : ''}</p>
-                        <p class="text-xs text-carbon"><strong>Zonas de dolor:</strong> ${zonesStr}</p>
-                        <p class="text-xs text-grafito"><strong>Contraindicaciones:</strong> ${contraStr}</p>
-                    </div>
-                    <button onclick="deleteBooking('${bk.id}', '${bk.date}', '${bk.time}')" class="px-3.5 py-2 rounded-xl bg-superficie border border-terracota text-terracota-dark hover:bg-terracota hover:text-superficie text-xs font-bold transition-colors flex items-center gap-1.5 shrink-0">
-                        <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-                        <span>Cancelar Turno</span>
-                    </button>
-                `;
-                container.appendChild(card);
-            });
-            lucide.createIcons();
-        }
 
         async function removeRangeBlock(id, date, fullDay, fromTime, toTime) {
             rangeBlocks = rangeBlocks.filter(b => b.id !== id);
@@ -2466,6 +3059,7 @@
                     window.horariosNube.push({ id: documento.id, ...documento.data() });
                 });
                 if (typeof renderTimeSlots === "function") renderTimeSlots();
+                if (typeof renderPublicMonthCalendar === "function") renderPublicMonthCalendar();
                 if (typeof renderAdminBookings === "function" && !document.getElementById('view-admin').classList.contains('hidden')) {
                     renderAdminBookings();
                 }
