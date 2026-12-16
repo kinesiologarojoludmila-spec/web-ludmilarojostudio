@@ -1607,11 +1607,16 @@
         return `${y}-${m}-${d}`;
     }
 
-    function getMaxBookingDateISO() {
-        const maxDate = new Date();
-        maxDate.setMonth(maxDate.getMonth() + 2);
-        return formatDateISO(maxDate);
-    }
+    function getMaxBookingDateISO(refDate = new Date()) {
+    const year = refDate.getFullYear();
+    const month = refDate.getMonth();
+    const day = refDate.getDate();
+
+    const targetMonth = day >= 15 ? month + 1 : month;
+    const lastDayOfTargetMonth = new Date(year, targetMonth + 1, 0);
+
+    return formatDateISO(lastDayOfTargetMonth);
+}
 
     function formatDateReadable(isoStr) {
         if (!isoStr) return '';
@@ -3129,9 +3134,9 @@
 
 <!-- ==================== CONEXIÓN FIREBASE AUTH & FIRESTORE EN TIEMPO REAL ==================== -->
 <script type="module">
-    import { initializeApp } from "[https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js](https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js)";
-    import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "[https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js](https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js)";
-    import { getFirestore, collection, addDoc, onSnapshot, query, where, getDocs, deleteDoc, doc } from "[https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore.js](https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore.js)";
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js";
+import { getFirestore, collection, addDoc, onSnapshot, query, where, getDocs, deleteDoc, doc } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-firestore.js";
 
     const firebaseConfig = {
         apiKey: "AIzaSyDE2i8RM8dBno0uQKb-qXEdRn81cYMqVl0",
