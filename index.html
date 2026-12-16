@@ -2225,7 +2225,8 @@
             const btn = document.createElement('button');
             btn.type = 'button';
 
-            if (status.blocked) {
+           if (status.blocked) {
+                const publicBlockedLabel = status.blockSource === 'booking' ? 'Ocupado' : 'No disponible';
                 btn.disabled = true;
                 btn.className = 'slot-tachado p-3 rounded-xl border border-carbon/20 text-left opacity-80 cursor-not-allowed flex flex-col justify-between';
                 btn.innerHTML = `
@@ -2233,7 +2234,7 @@
                         <span class="text-sm font-bold text-grafito line-through">${timeStr} hs</span>
                         <i data-lucide="ban" class="w-3.5 h-3.5 text-grafito"></i>
                     </div>
-                    <span class="text-[10px] uppercase tracking-wider font-bold text-grafito mt-1 truncate">${escapeHTML(status.reason)}</span>
+                    <span class="text-[10px] uppercase tracking-wider font-bold text-grafito mt-1 truncate">${publicBlockedLabel}</span>
                 `;
             } else {
                 btn.className = isSpecialHour
