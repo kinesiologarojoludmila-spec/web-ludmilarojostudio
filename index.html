@@ -1147,6 +1147,21 @@
         </div>
     </footer>
 
+    <!-- ==================== BOTÓN FLOTANTE DE INSTAGRAM ==================== -->
+<a id="floating-instagram-btn"
+   href="https://www.instagram.com/lic.rojoludmila/"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Seguir en Instagram @lic.rojoludmila"
+   class="fixed bottom-24 right-6 z-40 group flex items-center gap-3 bg-carbon hover:bg-terracota text-superficie pl-4 pr-3.5 py-3 rounded-full shadow-editorial border border-superficie/20 transition-all duration-200">
+    <span class="hidden sm:inline text-xs uppercase tracking-[0.14em] font-bold">
+        @lic.rojoludmila
+    </span>
+    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-terracota group-hover:bg-superficie text-white group-hover:text-terracota transition-colors shrink-0">
+        <i data-lucide="instagram" class="w-4 h-4"></i>
+    </span>
+</a>
+
     <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
     <a id="floating-whatsapp-btn"
        href="https://wa.me/5492284323833?text=Hola%20Ludmila%2C%20te%20escribo%20desde%20la%20web%20de%20Ludmila%20Rojo%20Studio%20para%20hacerte%20una%20consulta."
@@ -1591,7 +1606,7 @@
         if (btn) {
             const cleanPhone = (config.whatsappNumber || '5492284323833').replace(/\D/g, '');
             const msg = encodeURIComponent('Hola Ludmila, te escribo desde la web de Ludmila Rojo Studio para hacerte una consulta.');
-            btn.href = `[https://wa.me/$](https://wa.me/$){cleanPhone}?text=${msg}`;
+            btn.href = `https://wa.me/${cleanPhone}?text=${msg}`;
         }
     }
 
@@ -2392,7 +2407,7 @@
             `• *Domicilio:* ${config.studioAddress}`;
 
         const cleanPhone = (config.whatsappNumber || '5492284323833').replace(/\D/g, '');
-        document.getElementById('whatsapp-confirm-link').href = `[https://wa.me/$](https://wa.me/$){cleanPhone}?text=${encodeURIComponent(rawWaText)}`;
+        document.getElementById('whatsapp-confirm-link').href = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(rawWaText)}`;
 
         document.getElementById('success-modal-title').textContent = data.isSpecialHour ? 'Solicitud Registrada' : '¡Turno Confirmado!';
         document.getElementById('success-modal-subtitle').textContent = data.isSpecialHour
